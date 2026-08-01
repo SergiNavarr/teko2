@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TekoNex — Historia Clínica Unificada</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1b6969",
+              "primary-dim": "#025d5d",
+              "primary-container": "#a8efee",
+              "primary-fixed": "#a8efee",
+              "primary-fixed-dim": "#9ae1e0",
+              "on-primary": "#e0fffe",
+              "on-primary-container": "#005c5c",
+              "on-primary-fixed": "#004747",
+              "on-primary-fixed-variant": "#156666",
+              "secondary": "#0062a7",
+              "secondary-dim": "#005593",
+              "secondary-container": "#d2e4ff",
+              "secondary-fixed": "#d2e4ff",
+              "secondary-fixed-dim": "#b9d7ff",
+              "on-secondary": "#f7f9ff",
+              "on-secondary-container": "#005490",
+              "on-secondary-fixed": "#004172",
+              "on-secondary-fixed-variant": "#005ea1",
+              "tertiary": "#006e37",
+              "tertiary-dim": "#00602f",
+              "tertiary-container": "#6bfe9c",
+              "tertiary-fixed": "#6bfe9c",
+              "tertiary-fixed-dim": "#5bef90",
+              "on-tertiary": "#e8ffe8",
+              "on-tertiary-container": "#005f2f",
+              "on-tertiary-fixed": "#004a23",
+              "on-tertiary-fixed-variant": "#006a35",
+              "error": "#a83836",
+              "error-dim": "#67040d",
+              "error-container": "#fa746f",
+              "on-error": "#fff7f6",
+              "on-error-container": "#6e0a12",
+              "background": "#f6faf9",
+              "on-background": "#2a3434",
+              "surface": "#f6faf9",
+              "surface-bright": "#f6faf9",
+              "surface-dim": "#d1dcdb",
+              "surface-tint": "#1b6969",
+              "surface-variant": "#d9e5e4",
+              "surface-container": "#e7f0ef",
+              "surface-container-low": "#eef5f4",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#e1eae9",
+              "surface-container-highest": "#d9e5e4",
+              "on-surface": "#2a3434",
+              "on-surface-variant": "#566161",
+              "outline": "#727d7c",
+              "outline-variant": "#a9b4b3",
+              "inverse-surface": "#0a0f0f",
+              "inverse-on-surface": "#999e9d",
+              "inverse-primary": "#b6fefd",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            fontFamily: {
+              headline: ["Plus Jakarta Sans", "sans-serif"],
+              display: ["Plus Jakarta Sans", "sans-serif"],
+              body: ["Inter", "sans-serif"],
+              label: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      body { font-family: 'Inter', sans-serif; }
+      h1, h2, h3, h4, h5, h6, .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .material-symbols-outlined.filled {
+        font-variation-settings: 'FILL' 1;
+      }
+      .icon-unfilled {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
